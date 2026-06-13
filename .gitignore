@@ -1,0 +1,9 @@
+Manifest.toml
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
